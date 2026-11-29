@@ -13,26 +13,21 @@ My name is Randy Fay.
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--RECENT_ACTIVITY:start-->
-1. 💪 Opened PR [#30](undefined) in [ddev/ddev-upsun](https://github.com/ddev/ddev-upsun)<br>
-2. 💪 Opened PR [#65](undefined) in [ddev/github-action-setup-ddev](https://github.com/ddev/github-action-setup-ddev)<br>
-3. 💪 Opened PR [#64](undefined) in [ddev/github-action-setup-ddev](https://github.com/ddev/github-action-setup-ddev)<br>
-4. 💬 Commented on [#786](https://github.com/ddev/ddev.com/issues/786#issuecomment-7073449542) in [ddev/ddev.com](https://github.com/ddev/ddev.com)<br>
-5. 💪 Opened PR [#29](undefined) in [ddev/ddev-upsun](https://github.com/ddev/ddev-upsun)<br>
-6. 💪 Opened PR [#9165](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-7. 💪 Opened PR [#9164](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-8. 💬 Commented on [#9156](https://github.com/ddev/ddev/issues/9156#issuecomment-7064548757) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-9. ❗️ Opened issue [#9163](https://github.com/ddev/ddev/issues/9163) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-10. 💬 Commented on [#9161](https://github.com/ddev/ddev/issues/9161#issuecomment-7064238543) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-11. 💪 Opened PR [#9162](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-12. 💪 Opened PR [#9160](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-13. 💬 Commented on [#193](https://github.com/ddev/ddev-drupal-contrib/issues/193#issuecomment-7055870417) in [ddev/ddev-drupal-contrib](https://github.com/ddev/ddev-drupal-contrib)<br>
-14. ✔️ Closed issue [#193](https://github.com/ddev/ddev-drupal-contrib/issues/193) in [ddev/ddev-drupal-contrib](https://github.com/ddev/ddev-drupal-contrib)<br>
-15. 💬 Commented on [#6665](https://github.com/drush-ops/drush/issues/6665#issuecomment-7055863192) in [drush-ops/drush](https://github.com/drush-ops/drush)<br>
-16. 💬 Commented on [#6667](https://github.com/drush-ops/drush/pull/6667#issuecomment-7055856278) in [drush-ops/drush](https://github.com/drush-ops/drush)<br>
-17. 💬 Commented on [#2110](https://github.com/ddev/ddev/issues/2110#issuecomment-7053415827) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-18. 💬 Commented on [#9156](https://github.com/ddev/ddev/issues/9156#issuecomment-7042930697) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-19. 💬 Commented on [#9117](https://github.com/ddev/ddev/pull/9117#issuecomment-7041544089) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-20. 💬 Commented on [#9156](https://github.com/ddev/ddev/issues/9156#issuecomment-7041482161) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+1. 💬 Commented on [#9221](https://github.com/ddev/ddev/issues/9221#issuecomment-7221057494) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+2. ❗️ Opened issue [#9211](https://github.com/ddev/ddev/issues/9211) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+3. 💪 Opened PR [#9210](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+4. 💪 Opened PR [#9209](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+5. 💪 Opened PR [#9208](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+6. 💪 Opened PR [#545](undefined) in [socktainer/socktainer](https://github.com/socktainer/socktainer)<br>
+7. ❗️ Opened issue [#544](https://github.com/socktainer/socktainer/issues/544) in [socktainer/socktainer](https://github.com/socktainer/socktainer)<br>
+8. ❗️ Opened issue [#543](https://github.com/socktainer/socktainer/issues/543) in [socktainer/socktainer](https://github.com/socktainer/socktainer)<br>
+9. ❗️ Opened issue [#9207](https://github.com/ddev/ddev/issues/9207) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+10. ✔️ Closed issue [#13](https://github.com/rfay/socktainer/issues/13) in [rfay/socktainer](https://github.com/rfay/socktainer)<br>
+11. 💬 Commented on [#13](https://github.com/rfay/socktainer/issues/13#issuecomment-7182055558) in [rfay/socktainer](https://github.com/rfay/socktainer)<br>
+12. ✔️ Closed issue [#8](https://github.com/rfay/socktainer/issues/8) in [rfay/socktainer](https://github.com/rfay/socktainer)<br>
+13. 💬 Commented on [#8](https://github.com/rfay/socktainer/issues/8#issuecomment-7182055002) in [rfay/socktainer](https://github.com/rfay/socktainer)<br>
+14. 💬 Commented on [#9083](https://github.com/ddev/ddev/pull/9083#issuecomment-7181808650) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+15. 💬 Commented on [#9083](https://github.com/ddev/ddev/pull/9083#issuecomment-7181496287) in [ddev/ddev](https://github.com/ddev/ddev)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
