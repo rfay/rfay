@@ -13,26 +13,26 @@ My name is Randy Fay.
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--RECENT_ACTIVITY:start-->
-1. 👍 Approved [#9290](https://github.com/ddev/ddev/pull/9290#pullrequestreview-6205768562) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-2. 👍 Approved [#9289](https://github.com/ddev/ddev/pull/9289#pullrequestreview-6204704102) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-3. 👍 Approved [#9288](https://github.com/ddev/ddev/pull/9288#pullrequestreview-6204472664) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-4. 👍 Approved [#9287](https://github.com/ddev/ddev/pull/9287#pullrequestreview-6204385620) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-5. 💪 Opened PR [#9286](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-6. 💪 Opened PR [#9285](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-7. 💬 Commented on [#9269](https://github.com/ddev/ddev/issues/9269#issuecomment-7439759107) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-8. 💬 Commented on [#9269](https://github.com/ddev/ddev/issues/9269#issuecomment-7439741490) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-9. 💬 Commented on [#497376](https://github.com/microsoft/winget-pkgs/pull/497376#issuecomment-7439679085) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
-10. 💬 Commented on [#43](https://github.com/ddev/awesome-ddev/pull/43#issuecomment-7439373859) in [ddev/awesome-ddev](https://github.com/ddev/awesome-ddev)<br>
-11. 💪 Opened PR [#9283](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-12. 💬 Commented on [#497376](https://github.com/microsoft/winget-pkgs/pull/497376#issuecomment-7426865438) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
-13. 💬 Commented on [#497378](https://github.com/microsoft/winget-pkgs/pull/497378#issuecomment-7426858991) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
-14. 💬 Commented on [#497381](https://github.com/microsoft/winget-pkgs/pull/497381#issuecomment-7426851169) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
-15. 💬 Commented on [#497380](https://github.com/microsoft/winget-pkgs/pull/497380#issuecomment-7426845922) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
-16. 💬 Commented on [#497382](https://github.com/microsoft/winget-pkgs/pull/497382#issuecomment-7426841238) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
-17. 💬 Commented on [#497387](https://github.com/microsoft/winget-pkgs/pull/497387#issuecomment-7426820748) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
-18. 💬 Commented on [#497383](https://github.com/microsoft/winget-pkgs/pull/497383#issuecomment-7426813656) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
-19. 💬 Commented on [#497388](https://github.com/microsoft/winget-pkgs/pull/497388#issuecomment-7426806226) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
-20. 💪 Opened PR [#497388](undefined) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
+1. 💪 Opened PR [#59](undefined) in [ddev/ddev-drupal-solr](https://github.com/ddev/ddev-drupal-solr)<br>
+2. 👍 Approved [#808](https://github.com/ddev/ddev.com/pull/808#pullrequestreview-6315082193) in [ddev/ddev.com](https://github.com/ddev/ddev.com)<br>
+3. 💬 Commented on [#572](https://github.com/socktainer/socktainer/pull/572#issuecomment-7640564901) in [socktainer/socktainer](https://github.com/socktainer/socktainer)<br>
+4. ✔️ Closed issue [#8995](https://github.com/ddev/ddev/issues/8995) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+5. ✔️ Closed issue [#9170](https://github.com/ddev/ddev/issues/9170) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+6. ✔️ Closed issue [#9047](https://github.com/ddev/ddev/issues/9047) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+7. ✔️ Closed issue [#9333](https://github.com/ddev/ddev/issues/9333) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+8. 💬 Commented on [#9336](https://github.com/ddev/ddev/pull/9336#issuecomment-7633157436) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+9. 💪 Opened PR [#9338](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+10. 💬 Commented on [#9337](https://github.com/ddev/ddev/issues/9337#issuecomment-7631923771) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+11. ✔️ Closed issue [#9337](https://github.com/ddev/ddev/issues/9337) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+12. 💬 Commented on [#572](https://github.com/socktainer/socktainer/pull/572#issuecomment-7631442472) in [socktainer/socktainer](https://github.com/socktainer/socktainer)<br>
+13. 💬 Commented on [#278](https://github.com/ddev/coder-ddev/pull/278#issuecomment-7630250443) in [ddev/coder-ddev](https://github.com/ddev/coder-ddev)<br>
+14. 💬 Commented on [#9173](https://github.com/ddev/ddev/pull/9173#issuecomment-7629075984) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+15. 💬 Commented on [#9327](https://github.com/ddev/ddev/pull/9327#issuecomment-7628738933) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+16. 💬 Commented on [#9315](https://github.com/ddev/ddev/pull/9315#discussion_r4889831243) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+17. 💬 Commented on [#278](https://github.com/ddev/coder-ddev/pull/278#issuecomment-7627864193) in [ddev/coder-ddev](https://github.com/ddev/coder-ddev)<br>
+18. 💬 Commented on [#9311](https://github.com/ddev/ddev/pull/9311#issuecomment-7627795845) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+19. 👍 Approved [#9315](https://github.com/ddev/ddev/pull/9315#pullrequestreview-6301398310) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+20. 💪 Opened PR [#9336](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
