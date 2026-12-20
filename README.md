@@ -13,26 +13,26 @@ My name is Randy Fay.
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--RECENT_ACTIVITY:start-->
-1. 💪 Opened PR [#59](undefined) in [ddev/ddev-drupal-solr](https://github.com/ddev/ddev-drupal-solr)<br>
-2. 👍 Approved [#808](https://github.com/ddev/ddev.com/pull/808#pullrequestreview-6315082193) in [ddev/ddev.com](https://github.com/ddev/ddev.com)<br>
-3. 💬 Commented on [#572](https://github.com/socktainer/socktainer/pull/572#issuecomment-7640564901) in [socktainer/socktainer](https://github.com/socktainer/socktainer)<br>
-4. ✔️ Closed issue [#8995](https://github.com/ddev/ddev/issues/8995) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-5. ✔️ Closed issue [#9170](https://github.com/ddev/ddev/issues/9170) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-6. ✔️ Closed issue [#9047](https://github.com/ddev/ddev/issues/9047) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-7. ✔️ Closed issue [#9333](https://github.com/ddev/ddev/issues/9333) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-8. 💬 Commented on [#9336](https://github.com/ddev/ddev/pull/9336#issuecomment-7633157436) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-9. 💪 Opened PR [#9338](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-10. 💬 Commented on [#9337](https://github.com/ddev/ddev/issues/9337#issuecomment-7631923771) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-11. ✔️ Closed issue [#9337](https://github.com/ddev/ddev/issues/9337) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-12. 💬 Commented on [#572](https://github.com/socktainer/socktainer/pull/572#issuecomment-7631442472) in [socktainer/socktainer](https://github.com/socktainer/socktainer)<br>
-13. 💬 Commented on [#278](https://github.com/ddev/coder-ddev/pull/278#issuecomment-7630250443) in [ddev/coder-ddev](https://github.com/ddev/coder-ddev)<br>
-14. 💬 Commented on [#9173](https://github.com/ddev/ddev/pull/9173#issuecomment-7629075984) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-15. 💬 Commented on [#9327](https://github.com/ddev/ddev/pull/9327#issuecomment-7628738933) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-16. 💬 Commented on [#9315](https://github.com/ddev/ddev/pull/9315#discussion_r4889831243) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-17. 💬 Commented on [#278](https://github.com/ddev/coder-ddev/pull/278#issuecomment-7627864193) in [ddev/coder-ddev](https://github.com/ddev/coder-ddev)<br>
-18. 💬 Commented on [#9311](https://github.com/ddev/ddev/pull/9311#issuecomment-7627795845) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-19. 👍 Approved [#9315](https://github.com/ddev/ddev/pull/9315#pullrequestreview-6301398310) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-20. 💪 Opened PR [#9336](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+1. 💪 Opened PR [#21](undefined) in [ddev/mkcert](https://github.com/ddev/mkcert)<br>
+2. 💬 Commented on [#11](https://github.com/ddev/mkcert/issues/11#issuecomment-7877998953) in [ddev/mkcert](https://github.com/ddev/mkcert)<br>
+3. 💪 Opened PR [#9403](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+4. 💪 Opened PR [#20](undefined) in [ddev/mkcert](https://github.com/ddev/mkcert)<br>
+5. ❌ Closed PR [#18](undefined) in [ddev/mkcert](https://github.com/ddev/mkcert)<br>
+6. 💬 Commented on [#18](https://github.com/ddev/mkcert/pull/18#issuecomment-7877683940) in [ddev/mkcert](https://github.com/ddev/mkcert)<br>
+7. 💪 Opened PR [#19](undefined) in [ddev/mkcert](https://github.com/ddev/mkcert)<br>
+8. 💪 Opened PR [#9402](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+9. 💪 Opened PR [#18](undefined) in [ddev/mkcert](https://github.com/ddev/mkcert)<br>
+10. 💬 Commented on [#586](https://github.com/FiloSottile/mkcert/pull/586#issuecomment-7877385280) in [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)<br>
+11. 💬 Commented on [#692](https://github.com/FiloSottile/mkcert/pull/692#issuecomment-7877385066) in [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)<br>
+12. 💬 Commented on [#635](https://github.com/FiloSottile/mkcert/pull/635#issuecomment-7877384817) in [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)<br>
+13. 💬 Commented on [#376](https://github.com/FiloSottile/mkcert/issues/376#issuecomment-7877384591) in [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)<br>
+14. 💬 Commented on [#600](https://github.com/FiloSottile/mkcert/pull/600#issuecomment-7877384351) in [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)<br>
+15. 💬 Commented on [#622](https://github.com/FiloSottile/mkcert/pull/622#issuecomment-7877384123) in [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)<br>
+16. 💬 Commented on [#630](https://github.com/FiloSottile/mkcert/issues/630#issuecomment-7877383886) in [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)<br>
+17. 💬 Commented on [#631](https://github.com/FiloSottile/mkcert/pull/631#issuecomment-7877383635) in [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)<br>
+18. 💬 Commented on [#682](https://github.com/FiloSottile/mkcert/issues/682#issuecomment-7877383357) in [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)<br>
+19. 💬 Commented on [#685](https://github.com/FiloSottile/mkcert/pull/685#issuecomment-7877383151) in [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)<br>
+20. 💬 Commented on [#688](https://github.com/FiloSottile/mkcert/pull/688#issuecomment-7877382871) in [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
